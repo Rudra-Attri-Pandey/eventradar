@@ -1,5 +1,9 @@
 # EventRadar — Community Event Board
 
+> **[Open the live app ->](https://eventradar-tau.vercel.app)**
+>
+> Free to use, no signup. This repo is the source; the deployment runs on Vercel's free tier.
+
 Tinder-style local event discovery. Real Express backend + dual-mode store (Supabase when configured, JSON file otherwise); users submit real local events, swipe the shared deck, and optionally scan flyers with Gemini vision.
 
 **Planned:** location-aware discovery — geolocation, adjustable radius, live provider data and artist alerts. Design and trade-offs: [`docs/architecture-event-discovery.md`](docs/architecture-event-discovery.md).
