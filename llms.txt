@@ -1,0 +1,22 @@
+# EventRadar
+
+> EventRadar is an Express web app (ISC) for local community event discovery. Users submit events, browse a shared deck and like or pass on them. Events persist to Supabase PostgREST when both Supabase variables are set, or to a gitignored JSON file otherwise. Gemini vision can read a flyer when `GEMINI_API_KEY` is set; without a key the flyer endpoint returns an honest 503 and the scan visualizer stays a labeled demo. There is no auth; the demo is rate-limited only.
+
+Run locally with `npm install`, then `npm start`, and open
+http://localhost:3015. There is no test script yet; verify by booting the app
+and checking `GET /api/health`.
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/README.md): run steps, API, storage modes and the honest capability list
+- [SKILL.md](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/SKILL.md): capabilities, modes, API and verification
+- [AGENTS.md](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/AGENTS.md): repo rules, layout and commands for coding agents
+- [ROOM.md](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/ROOM.md): shared board - current state, open tasks, claim protocol
+- [Discovery design](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/docs/architecture-event-discovery.md): planned location-aware discovery and trade-offs
+- [Server](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/server.js): routes, validation, store and flyer vision
+
+## Optional
+
+- [CLAUDE.md](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/CLAUDE.md): Claude Code entry point
+- [GEMINI.md](https://raw.githubusercontent.com/Rudra-Attri-Pandey/eventradar/main/GEMINI.md): Gemini CLI and Antigravity entry point
+- License: ISC, declared in `package.json`

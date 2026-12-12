@@ -6,7 +6,25 @@
 
 Tinder-style local event discovery. Real Express backend + dual-mode store (Supabase when configured, JSON file otherwise); users submit real local events, swipe the shared deck, and optionally scan flyers with Gemini vision.
 
-**Planned:** location-aware discovery — geolocation, adjustable radius, live provider data and artist alerts. Design and trade-offs: [`docs/architecture-event-discovery.md`](docs/architecture-event-discovery.md).
+**Planned:** location-aware discovery - geolocation, adjustable radius, live provider data and artist alerts. Design and trade-offs: [`docs/architecture-event-discovery.md`](docs/architecture-event-discovery.md).
+
+---
+
+## Working on this repo (humans and agents)
+
+This repo is a room: take one task from the board, finish it, and leave the
+journal entry that helps the next worker.
+
+- [`AGENTS.md`](AGENTS.md) - rules, layout and commands
+- [`SKILL.md`](SKILL.md) - task-level API and usage guide
+- [`ROOM.md`](ROOM.md) - current state, board and claim protocol
+- [`docs/JOURNAL.md`](docs/JOURNAL.md) - append-only visit history
+
+There is no test script or CI yet; board tasks ER-002 and ER-003 add both.
+Claude Code and Gemini CLI/Antigravity load `CLAUDE.md` and `GEMINI.md`; other
+agents can start from `llms.txt`.
+
+---
 
 ## Run
 
