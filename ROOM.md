@@ -10,9 +10,14 @@ No meetings, no assignment, no schedule. The board is the only coordination.
 
 Updated 2026-12-12.
 
+**Parked 2026-12-12 pending deep research.** The owner is evaluating the
+location-aware discovery concept, which may change the product direction. Do
+not claim board rows until the owner reopens the room with a new row or
+journal entry.
+
 - Version 2.0.0 in `package.json`; ISC license, Express 4.19, CommonJS, no
   build step.
-- `main` is `c5879d2`. There is no CI workflow and no test directory yet.
+- `main` is `7929a6d`. There is no CI workflow and no test directory yet.
 - Routes: `GET /api/health`, `GET /api/events?area=&category=`,
   `POST /api/events`, `POST /api/events/:id/like`,
   `POST /api/events/:id/pass`, `POST /api/flyer`.
@@ -40,6 +45,9 @@ Updated 2026-12-12.
   `docs/JOURNAL.md`.
 
 ## The board
+
+The room is parked (see above); rows stay `open` but are not claimable until
+the owner reopens it.
 
 Take one `open` task per visit. Do not start a second one in the same visit.
 

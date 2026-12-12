@@ -22,3 +22,14 @@ Worker: OpenCode agent
 Next worker: ER-001 is mechanical. ER-002 and ER-003 unblock the rest. ER-005
 and ER-006 protect the behavior users actually hit. Do not commit `.env`,
 `data/`, uploaded flyers or real attendee details.
+
+## 2026-12-12 - parked pending deep research
+
+Worker: OpenCode agent
+
+- Owner parked application work while a deep research pass evaluates the
+  location-aware discovery concept and a possible product-direction change.
+- Board rows stay `open` but are not claimable until the owner reopens the
+  room. ER-002 and ER-003 remain the foundation when work resumes.
+- No code, route, validation rule, rate limit or capability claim changed.
+
